@@ -182,9 +182,3 @@ The easiest way to deploy this Next.js app is via [Vercel](https://vercel.com/):
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ---
-
-## 📱 App Links & Socials
-- **Web App Link:** [Mobile Repair POS Live](https://mobile-repair-pos.vercel.app/)
-- **Android App:** [Coming Soon](#)
-- **iOS App:** [Coming Soon](#)
-- **Support Group:** [Telegram/Discord Link](#)
